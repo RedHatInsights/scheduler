@@ -1,5 +1,5 @@
 # Multi-stage build for Kafka Producer
-FROM registry.access.redhat.com/hi/go:latest-fips-builder@sha256:14164c3643a04ddf8bc2f1193e316d84f80d675a53894fa5fd0563253f34fb1a AS builder
+FROM registry.access.redhat.com/hi/go:latest-fips-builder@sha256:57682c51a84471c3cf235a64644f329599515c2f82466ca4018cf4375000c7eb AS builder
 
 USER 0
 
@@ -21,7 +21,7 @@ RUN if [ -f /cachi2/cachi2.env ]; then source /cachi2/cachi2.env; fi && \
     CGO_ENABLED=1 GOOS=linux go build -o kafka-producer ./cmd/kafka-producer/
 
 # Final stage
-FROM registry.access.redhat.com/hi/go:latest-fips@sha256:2b5aba77b1f249f939e8887553291ce5c4222d2b45304c1fec0888909299ac9b
+FROM registry.access.redhat.com/hi/go:latest-fips@sha256:b1252bb2192026fa8115d230ff7a4d8fe8e1c640745aaac3e6086e68401c726f
 
 WORKDIR /app
 
