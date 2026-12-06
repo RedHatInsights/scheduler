@@ -13,7 +13,7 @@ require (
 	github.com/IBM/sarama v1.62.0
 	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.25
+	github.com/aws/aws-sdk-go-v2/config v1.33.26
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.5
 	github.com/confluentinc/confluent-kafka-go/v2 v2.16.1
 	github.com/go-redis/redis/v8 v8.11.5
