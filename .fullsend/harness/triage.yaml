@@ -1,0 +1,26 @@
+# Narrows the (already forge-neutral) upstream trigger to Jira issues
+# carrying exactly this repo's `repo:` label, so a mislabeled issue can't
+# get dispatched by more than one repo's poller. The Jira poller reads only
+# the harness `trigger:`, so this can't live on the agents entry in
+# hcc-integrations.yaml (RedHatInsights/hcc-fullsend). That field only
+# affects GitHub routing, where this Jira-only expression would suppress
+# triage altogether.
+#
+# Everything else for triage lives in the agents entry in
+# hcc-integrations.yaml (RedHatInsights/hcc-fullsend).
+base: https://raw.githubusercontent.com/fullsend-ai/agents/8f5ebd4ad8021d6d593e1f692e81bb22ce2549da/harness/triage.yaml#sha256=ba7c2d5949fe4e0f94e9b0120c847ef06cef7e9d632689371bf081c2506552e8
+trigger: >
+    has(event.source) && event.source.system == "jira"
+    && event.entity.kind == "work_item"
+    && "repo:RedHatInsights/scheduler" in event.state.labels
+    && event.state.labels.filter(label, label.startsWith("repo:")).size() == 1
+    && (
+         (event.transition.kind == "label_changed"
+           && event.transition.label.action == "added"
+           && event.transition.label.name == "ready-for-triage")
+         ||
+         (event.transition.kind == "comment_added"
+           && has(event.transition.comment.command)
+           && event.transition.comment.command == "/fs-triage"
+           && event.actor.kind == "human")
+       )

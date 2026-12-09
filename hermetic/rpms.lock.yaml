@@ -18,13 +18,13 @@ arches:
     name: cyrus-sasl-devel
     evr: 2.1.28-37.2.hum1
     sourcerpm: cyrus-sasl-2.1.28-37.2.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/gcc-c++-16.2.1-3.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/gcc-c++-16.2.1-3.3.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 18229904
-    checksum: sha256:956b87e88b79f52eb579a035f5c246c8ead87bfc1ff306ce258f56e965bd12fb
+    size: 18235591
+    checksum: sha256:009f2cde6a77680dd83888eb609e048c06078cd2e35c8d0cc9fa0bbeb4702c1a
     name: gcc-c++
-    evr: 16.2.1-3.1.hum1
-    sourcerpm: gcc-16.2.1-3.1.hum1.src.rpm
+    evr: 16.2.1-3.3.hum1
+    sourcerpm: gcc-16.2.1-3.3.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libblkid-2.42.4-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 142463
@@ -60,13 +60,13 @@ arches:
     name: libsmartcols
     evr: 2.42.4-2.1.hum1
     sourcerpm: util-linux-2.42.4-2.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libstdc++-devel-16.2.1-3.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libstdc++-devel-16.2.1-3.3.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 6339730
-    checksum: sha256:1a7e5f9cd0c33eeb99bf09275154f5175619308965f0f307e9fbd830cb409cfb
+    size: 6363272
+    checksum: sha256:f292cab6a20db8989898b88af60fd3c1be71b0e47f9d064b0617f8e22510822b
     name: libstdc++-devel
-    evr: 16.2.1-3.1.hum1
-    sourcerpm: gcc-16.2.1-3.1.hum1.src.rpm
+    evr: 16.2.1-3.3.hum1
+    sourcerpm: gcc-16.2.1-3.3.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libuuid-2.42.4-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 32985
@@ -74,13 +74,13 @@ arches:
     name: libuuid
     evr: 2.42.4-2.1.hum1
     sourcerpm: util-linux-2.42.4-2.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-devel-3.5.9-0.3.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-devel-3.5.10-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 4559208
-    checksum: sha256:62fe740f97f47b0ebe61d5b9bf82f32ecb251b359ecff73fe2da4550be785516
+    size: 4562483
+    checksum: sha256:55d2343c82e6a3c9f93f34ce051a1f9fbec1865253f7f53a461f9528b71c440d
     name: openssl-devel
-    evr: 1:3.5.9-0.3.hum1
-    sourcerpm: openssl-3.5.9-0.3.hum1.src.rpm
+    evr: 1:3.5.10-0.1.hum1
+    sourcerpm: openssl-3.5.10-0.1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/r/readline-8.3-7.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 241235
@@ -88,20 +88,20 @@ arches:
     name: readline
     evr: 8.3-7.1.hum1
     sourcerpm: readline-8.3-7.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/sqlite-3.54.0-0.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/sqlite-3.55.0-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 1044636
-    checksum: sha256:d0e4b783478f620d980edfd3075c9ef3d5a71039796248261544aace5a0a13a0
+    size: 1071112
+    checksum: sha256:ec602b7efd05f92879f800e7d64c81275ae033eed68a71c0ce1125f331a41bc2
     name: sqlite
-    evr: 3.54.0-0.1.hum1
-    sourcerpm: sqlite-3.54.0-0.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/sqlite-libs-3.54.0-0.1.hum1.x86_64.rpm
+    evr: 3.55.0-0.1.hum1
+    sourcerpm: sqlite-3.55.0-0.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/sqlite-libs-3.55.0-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 849632
-    checksum: sha256:9f514c4e3db9e70e7f79a1cb014d3d93cd73561161b0e263354746f898e9f269
+    size: 867269
+    checksum: sha256:1f07384fe97babc3cc8b228d961b938ac364dc22c831838debb3ed61d61dadb5
     name: sqlite-libs
-    evr: 3.54.0-0.1.hum1
-    sourcerpm: sqlite-3.54.0-0.1.hum1.src.rpm
+    evr: 3.55.0-0.1.hum1
+    sourcerpm: sqlite-3.55.0-0.1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/u/util-linux-2.42.4-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 1384908
