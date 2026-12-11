@@ -88,20 +88,20 @@ arches:
     name: readline
     evr: 8.3-7.1.hum1
     sourcerpm: readline-8.3-7.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/sqlite-3.55.0-0.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/sqlite-3.55.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 1071112
-    checksum: sha256:ec602b7efd05f92879f800e7d64c81275ae033eed68a71c0ce1125f331a41bc2
+    size: 1087462
+    checksum: sha256:8e36d6cd72fb7c868751a9ddc08975c5da9af808fdd366ec5179ace883d00c83
     name: sqlite
-    evr: 3.55.0-0.1.hum1
-    sourcerpm: sqlite-3.55.0-0.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/sqlite-libs-3.55.0-0.1.hum1.x86_64.rpm
+    evr: 3.55.0-1.hum1
+    sourcerpm: sqlite-3.55.0-1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/sqlite-libs-3.55.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 867269
-    checksum: sha256:1f07384fe97babc3cc8b228d961b938ac364dc22c831838debb3ed61d61dadb5
+    size: 881289
+    checksum: sha256:ee442fa9b71872c464042479bdaffab72cb410e97b3fb419ef2522b1ece2d904
     name: sqlite-libs
-    evr: 3.55.0-0.1.hum1
-    sourcerpm: sqlite-3.55.0-0.1.hum1.src.rpm
+    evr: 3.55.0-1.hum1
+    sourcerpm: sqlite-3.55.0-1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/u/util-linux-2.42.4-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 1384908
