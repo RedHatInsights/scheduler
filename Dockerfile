@@ -1,5 +1,5 @@
 # Multi-stage build for smaller final image
-FROM registry.access.redhat.com/hi/go:latest-fips-builder@sha256:8226f070f19a5351e7ecf4e2b0af7642a818bd12d77b42c685292620d6fa71dd AS builder
+FROM registry.access.redhat.com/hi/go:latest-fips-builder@sha256:384ffc9909ee6f58ac8679053f5451012c76e50a96badb20d86081fdb3ea98ba AS builder
 
 USER 0
 
@@ -28,7 +28,7 @@ RUN dnf5 install -y ca-certificates sqlite && \
     dnf5 clean all
 
 # Final stage - minimal runtime image
-FROM registry.access.redhat.com/hi/go:latest-fips@sha256:b0856f40b8b34a5289830bddfa61c9bbbaf29e798086bda45a864ceee380e25d
+FROM registry.access.redhat.com/hi/go:latest-fips@sha256:d9a6d3fc4c9675d8bf1c2106d916ce6192f79c870d2a694786db550fa35d6250
 
 # Copy runtime dependencies from builder
 COPY --from=builder /usr/lib64/libsqlite3* /usr/lib64/
