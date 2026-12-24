@@ -74,13 +74,27 @@ arches:
     name: libuuid
     evr: 2.42.4-2.1.hum1
     sourcerpm: util-linux-2.42.4-2.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-devel-3.5.10-0.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-config-fips-3.5.10-0.2.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 4562483
-    checksum: sha256:55d2343c82e6a3c9f93f34ce051a1f9fbec1865253f7f53a461f9528b71c440d
+    size: 19276
+    checksum: sha256:3fa7c71b2800f3aa6efd3719cccf0d278530e1bfe29d4d9b7715114eee809600
+    name: openssl-config-fips
+    evr: 1:3.5.10-0.2.hum1
+    sourcerpm: openssl-3.5.10-0.2.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-devel-3.5.10-0.2.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 4562379
+    checksum: sha256:653247778e9873d188edfe0ec5a237856f604749e1dd9ab406f9d53651ef6fc6
     name: openssl-devel
-    evr: 1:3.5.10-0.1.hum1
-    sourcerpm: openssl-3.5.10-0.1.hum1.src.rpm
+    evr: 1:3.5.10-0.2.hum1
+    sourcerpm: openssl-3.5.10-0.2.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-libs-3.5.10-0.2.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 2489047
+    checksum: sha256:eb11c414815a1e097aa0079397a458c816cd837e2801625865cccb3c7ff81ae3
+    name: openssl-libs
+    evr: 1:3.5.10-0.2.hum1
+    sourcerpm: openssl-3.5.10-0.2.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/r/readline-8.3-7.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 241235
