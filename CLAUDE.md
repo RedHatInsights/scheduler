@@ -156,8 +156,9 @@ The scheduler uses PostgreSQL as the source of truth and Redis as a fast, distri
 - `scheduler_db_sync_duration_seconds` (histogram) - How long each sync takes
 - `scheduler_db_sync_jobs_loaded` (histogram) - Number of jobs loaded per sync
 - `scheduler_db_sync_operations_total{operation,status}` (counter) - Count of syncs by type (startup/periodic) and outcome (success/error)
+- `scheduler_db_sync_failures_total{type}` (counter) - Count of sync failures by failure stage (postgres_load, redis_sync)
 
-**Alert if**: p95 duration > 5s, error rate > 5%, or jobs_loaded unexpectedly high (indicates misconfigured lookahead window).
+**Alert if**: p95 duration > 5s, error rate > 5%, jobs_loaded unexpectedly high (indicates misconfigured lookahead window), or failure rate rises for either type — `postgres_load` failures indicate database connectivity issues, `redis_sync` failures indicate Redis connectivity issues.
 
 See [Database Sync Metrics Documentation](docs/db-sync-metrics.md) for detailed monitoring guidance.
 
